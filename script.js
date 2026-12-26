@@ -1,4 +1,4 @@
-const WEBHOOK_URL ="https://pranav03ch.app.n8n.cloud/webhook-test/8b3e2dd0-fe65-4599-bfaf-61f6bc316966";
+const WEBHOOK_URL ="https://pranav03ch.app.n8n.cloud/webhook/8b3e2dd0-fe65-4599-bfaf-61f6bc316966";
 
 const form = document.getElementById("analyzerForm");
 const button = document.getElementById("analyzeBtn");
